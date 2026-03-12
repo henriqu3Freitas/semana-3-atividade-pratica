@@ -1,0 +1,63 @@
+:root {
+    --sidebar-bg: #4d4bcc;
+    --text-dark: #333;
+    --text-light: #000000;
+    --accent: #4d4bcc;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+
+body { background-color: #ddd; display: flex; justify-content: center; padding: 40px 0; }
+
+.container {
+    width: 900px;
+    background: white;
+    display: grid;
+    grid-template-columns: 35% 65%;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.sidebar { background-color: var(--sidebar-bg); padding: 40px 30px; color: var(--text-dark); }
+
+.profile-img {
+    max-width: 150px; 
+    width: 100%; 
+    height: auto; 
+    filter: grayscale(20%);
+    margin-bottom: 30px;
+    border-bottom: 2px solid var(--accent);
+    display: block; 
+    margin-left: auto; 
+    margin-right: auto; 
+    border-radius: 100px;
+}
+
+.sidebar h3 { font-size: 14px; letter-spacing: 2px; border-bottom: 1px solid #ccc; margin: 30px 0 15px; padding-bottom: 5px; }
+
+.summary { font-style: italic; font-size: 14px; line-height: 1.6; color: var(--text-light); }
+
+.skills-list, .education-item { list-style: none; font-size: 13px; line-height: 2; }
+
+.main-content { padding: 50px; background: #fff; }
+
+header h1 { font-size: 32px; letter-spacing: 4px; font-weight: 400; }
+
+.job-title { font-size: 18px; color: var(--accent); margin-bottom: 10px; }
+
+.contact-info { font-size: 12px; color: var(--text-light); margin-bottom: 40px; }
+
+h2 { font-size: 16px; letter-spacing: 3px; border-bottom: 1px solid #eee; margin-bottom: 20px; padding-bottom: 5px; color: var(--text-dark); }
+
+.item { margin-bottom: 25px; }
+
+.header-item { display: flex; justify-content: space-between; align-items: baseline; }
+
+.header-item h3 { font-size: 15px; font-weight: 700; }
+
+.date, .tech { font-size: 12px; font-style: italic; color: var(--text-light); }
+
+.company { font-weight: 600; font-size: 14px; margin-bottom: 8px; color: var(--text-light); }
+
+ul { padding-left: 18px; font-size: 13px; color: var(--text-light); line-height: 1.6; }
+
+p { font-size: 13px; color: var(--text-light); margin-top: 5px; }
